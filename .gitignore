@@ -1,16 +1,22 @@
-node_modules/
-.expo/
-dist/
-npm-debug.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-*.orig.*
-web-build/
-.DS_Store
-*.pem
+# Environment
 .env
-android/
-ios/
+*.env.local
+
+# macOS
+.DS_Store
+
+# Xcode
+ios/build/
+ios/*.xcworkspace
+ios/Pods/
+ios/*.xcuserstate
+ios/.build/
+*.xcuserdata/
+xcuserdata/
+
+# Node
+backend/node_modules/
+backend/npm-debug.log*
+
+# Docker
+postgres_data/
